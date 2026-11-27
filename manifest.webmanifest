@@ -1,0 +1,15 @@
+{
+  "name": "100Days",
+  "short_name": "100Days",
+  "description": "A little gift for our 100 days.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fde5dd",
+  "theme_color": "#ddbfd1",
+  "icons": [
+    { "src": "images/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "images/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

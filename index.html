@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#ddbfd1" />
+    <meta name="description" content="A little gift for our 100 days." />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="100Days" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="images/icon-180.png" />
+    <title>100Days</title>
+    <link rel="stylesheet" href="style.css?v=37" />
+    <script src="script.js?v=37" defer></script>
+    <script src="install-tip.js?v=1" defer></script>
+  </head>
+  <body>
+    <main class="cover-page" id="cover-page">
+      <div class="cover-sparkles" aria-hidden="true"><i>✦</i><i>✧</i><i>✦</i><i>✧</i><i>✦</i></div>
+      <div class="cover-inner">
+        <h1 class="cover-title" aria-label="100Days">100<span class="days-word">D<span class="letter-a">a</span>ys</span></h1>
+        <div class="envelope-stage">
+          <div class="envelope" aria-hidden="true">
+            <span class="envelope-back"></span>
+            <div class="letter-window">
+              <section class="memory-menu-paper paper-in-envelope" id="menu-paper" role="dialog" aria-modal="true" aria-label="选择阅读内容" aria-hidden="true">
+                <div class="paper-holes" aria-hidden="true"><i></i><i></i><i></i></div>
+                <nav class="paper-tabs" aria-label="阅读选项">
+                  <button class="paper-tab" type="button" data-tab="memories" aria-pressed="false">回忆</button>
+                  <button class="paper-tab" type="button" data-tab="letter" aria-pressed="false">一封信</button>
+                </nav>
+              </section>
+            </div>
+            <span class="envelope-flap"></span>
+            <span class="envelope-front"></span>
+            <span class="envelope-seal">♥</span>
+          </div>
+          <button class="envelope-button" id="open-envelope" type="button" aria-label="打开纪念信封" aria-expanded="false"></button>
+        </div>
+      </div>
+    </main>
+    <div class="opening-overlay" id="opening-overlay" hidden aria-hidden="true"></div>
+    <section class="letter-page" id="letter-page" aria-hidden="true" aria-label="一封信" hidden>
+      <button class="letter-back" id="letter-back" type="button">‹ 返回</button>
+      <article class="long-letter">
+        <p class="letter-kicker">TO YOU · DAY 100</p>
+        <h2>给最特别的你</h2>
+        <div class="letter-copy">
+          <p>hello呀，我滴爽妹，这么快我们已经100天了，虽然我们能待在一起的时间真的很少，能聊的话题也不多，也可能不是没话说，是习惯先替对方想。有时候我想说啥，又怕你上了一周课已经很累，就算了，然后又习惯了无聊的生活了。这样有点像我替你做了决定。感觉我们有点像，有什么话都会憋着还是怎么滴就没说了，我也说不清楚感觉是这样的，感觉好尴尬。。。我也不怎么会开口，平常就逗比一个。但我真的喜欢你呀。你平常出来还要顶着父母的压力，来见一个这么呆的人。我还搞得快整个学校都知道了这事，你平常会有谁会调侃你嘛？我也在意你。你说一些认真的话的时候还会发一个 嘿嘿。感觉有的时候眼睛都快说话了，但可能我还是没懂。你跑到福大来送亲手做的礼盒真的很感动呀，我真没想到真的我真的会收到这么精心的礼物呀。（我舍友那天晚上骂了一晚上嘿嘿 他说这辈子没见过）你在学校遇到什么事也都可以跟我讲呀，我也好奇嘛。。。</p>
+          <p>100天快乐，等你有空了再出去玩呗。</p>
+          <p>你真的很漂亮的，希望你周末回家能好好睡觉，少被催着上课。也希望能有话直说，不感觉尴尬就越来越不尴尬了嘿嘿。</p>
+          <p class="letter-signoff">——程功</p>
+        </div>
+      </article>
+    </section>
+    <section class="memory-view" id="memory-view" aria-hidden="true" aria-label="回忆相册" hidden>
+      <button class="memory-back" id="memory-back" type="button">‹ 返回</button>
+      <div class="memory-deck" aria-live="polite">
+        <div class="memory-stack" id="memory-stack">
+          <article class="memory-sheet" data-page="0" aria-label="回忆第1页">
+            <div class="memory-content">
+              <div class="memory-photo-grid" aria-label="第一次见面时的聊天记录">
+                <button class="memory-photo" type="button" data-full="images/memories/first-01.jpg" aria-label="放大查看第1张照片"><img src="images/memories/first-01.jpg" alt="第一次见面时的聊天记录截图一" /></button>
+                <button class="memory-photo" type="button" data-full="images/memories/first-02.jpg" aria-label="放大查看第2张照片"><img src="images/memories/first-02.jpg" alt="第一次见面时的聊天记录截图二" /></button>
+                <button class="memory-photo" type="button" data-full="images/memories/first-03.jpg" aria-label="放大查看第3张照片"><img src="images/memories/first-03.jpg" alt="第一次见面时的聊天记录截图三" /></button>
+                <button class="memory-photo" type="button" data-full="images/memories/first-04.jpg" aria-label="放大查看第4张照片"><img src="images/memories/first-04.jpg" alt="第一次见面时的聊天记录截图四" /></button>
+              </div>
+              <p class="memory-caption">第一次见到你，就让xzh帮我去了解一下了</p>
+            </div>
+          </article>
+          <article class="memory-sheet" data-page="1" aria-label="回忆第2页">
+            <div class="memory-content memory-content-collage">
+              <div class="memory-photo-grid memory-photo-grid-two" aria-label="之前的朋友圈照片">
+                <button class="memory-photo" type="button" data-full="images/memories/second-01.jpg" aria-label="放大查看第1张照片"><img src="images/memories/second-01.jpg" alt="在木质建筑前的照片" /></button>
+                <button class="memory-photo" type="button" data-full="images/memories/second-02.jpg" aria-label="放大查看第2张照片"><img src="images/memories/second-02.jpg" alt="女孩的近照" /></button>
+              </div>
+              <p class="memory-caption">之前的朋友圈，好萌</p>
+            </div>
+          </article>
+          <article class="memory-sheet" data-page="2" aria-label="回忆第3页">
+            <div class="memory-content memory-content-single">
+              <button class="memory-photo memory-photo-portrait" type="button" data-full="images/memories/third-01.jpg" aria-label="放大查看这张照片"><img src="images/memories/third-01.jpg" alt="第一次一起出去玩的合影" /></button>
+              <p class="memory-caption">第一次出去玩，紧张死我了，根本说不出话来（我也太丑了吧......）</p>
+            </div>
+          </article>
+          <article class="memory-sheet" data-page="3" aria-label="回忆第4页">
+            <div class="memory-content memory-content-single">
+              <button class="memory-photo memory-photo-landscape" type="button" data-full="images/memories/fourth-01.jpg" aria-label="放大查看这张照片"><img src="images/memories/fourth-01.jpg" alt="一起吃寿司时的合影" /></button>
+              <p class="memory-caption">那次单独出去吃寿司，还记得拍了两个小时队。。。</p>
+            </div>
+          </article>
+          <article class="memory-sheet" data-page="4" aria-label="回忆第5页">
+            <div class="memory-content memory-content-single">
+              <button class="memory-photo memory-photo-portrait" type="button" data-full="images/memories/fifth-01.jpg" aria-label="放大查看这张照片"><img src="images/memories/fifth-01.jpg" alt="密室逃脱时的合影" /></button>
+              <p class="memory-caption">密室逃脱，感觉没有很恐怖嘿嘿</p>
+            </div>
+          </article>
+          <article class="memory-sheet" data-page="5" aria-label="回忆第6页">
+            <div class="memory-content memory-content-single">
+              <button class="memory-photo memory-photo-landscape" type="button" data-full="images/memories/sixth-01.jpg" aria-label="放大查看这张照片"><img src="images/memories/sixth-01.jpg" alt="在三坊七巷里面的合影" /></button>
+              <p class="memory-caption">在三坊七巷里面</p>
+            </div>
+          </article>
+          <article class="memory-sheet" data-page="6" aria-label="回忆第7页">
+            <div class="memory-content memory-content-single">
+              <button class="memory-photo memory-photo-instant" type="button" data-full="images/memories/seventh-01.jpg" aria-label="放大查看这张拍立得照片"><img src="images/memories/seventh-01.jpg" alt="第一次拍的拍立得合影" /></button>
+              <p class="memory-caption">我第一次拍这种拍立得</p>
+            </div>
+          </article>
+          <article class="memory-sheet" data-page="7" aria-label="回忆第8页">
+            <div class="memory-content memory-content-single">
+              <button class="memory-photo memory-photo-landscape" type="button" data-full="images/memories/eighth-01.jpg" aria-label="放大查看这张照片"><img src="images/memories/eighth-01.jpg" alt="当助教时拍的照片" /></button>
+              <p class="memory-caption">回去当助教偷偷拍的</p>
+            </div>
+          </article>
+          <article class="memory-sheet" data-page="8" aria-label="回忆第9页">
+            <div class="memory-content memory-content-single">
+              <button class="memory-photo memory-photo-portrait-medium" type="button" data-full="images/memories/ninth-01.jpg" aria-label="放大查看这张照片"><img src="images/memories/ninth-01.jpg" alt="夜晚在楼下的合影" /></button>
+              <p class="memory-caption">跑你家楼下，香迷糊了</p>
+            </div>
+          </article>
+          <article class="memory-sheet" data-page="9" aria-label="回忆第10页">
+            <div class="memory-content memory-content-single">
+              <button class="memory-photo memory-photo-portrait-medium" type="button" data-full="images/memories/tenth-01.jpg" aria-label="放大查看这张照片"><img src="images/memories/tenth-01.jpg" alt="看完电影后一起散步的合影" /></button>
+              <p class="memory-caption">看完电影去吃点吃的，被抓包了</p>
+            </div>
+          </article>
+          <article class="memory-sheet" data-page="10" aria-label="回忆第11页">
+            <div class="memory-content memory-content-single">
+              <button class="memory-photo memory-photo-portrait-medium" type="button" data-full="images/memories/eleventh-01.jpg" aria-label="放大查看这张照片"><img src="images/memories/eleventh-01.jpg" alt="万圣节一起出门的合影" /></button>
+              <p class="memory-caption">万圣节 好不容易偷跑出来的</p>
+            </div>
+          </article>
+          <article class="memory-sheet" data-page="11" aria-label="回忆第12页">
+            <div class="memory-content memory-content-single memory-content-video">
+              <div class="memory-video-frame">
+                <video class="memory-video" controls playsinline webkit-playsinline preload="metadata" aria-label="你做的视频">
+                  <source src="videos/memory-final.mp4" type="video/mp4" />
+                  当前浏览器暂不支持播放这个视频。
+                </video>
+              </div>
+              <p class="memory-caption">最后，还有你做的视频</p>
+            </div>
+          </article>
+        </div>
+      </div>
+      <nav class="memory-controls" aria-label="回忆翻页">
+        <button class="memory-nav" id="memory-prev" type="button" aria-label="上一页" disabled>上一页</button>
+        <button class="memory-nav" id="memory-next" type="button" aria-label="下一页">下一页</button>
+      </nav>
+    </section>
+    <div class="image-lightbox" id="image-lightbox" role="dialog" aria-modal="true" aria-label="放大查看照片" aria-hidden="true" tabindex="-1" hidden>
+      <img id="image-lightbox-image" alt="" />
+    </div>
+  </body>
+</html>
